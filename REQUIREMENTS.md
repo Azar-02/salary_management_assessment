@@ -6,7 +6,7 @@ Give ACME's HR manager a dependable place to maintain and explore compensation f
 
 ## Users and scope
 
-The first release is an internal HR workspace with one assumed user role: HR manager. It includes an employee directory with search and filters; employee profile and current salary; salary updates with effective dates and a readable history; and a dashboard with headcount and salary summaries by country, department, and currency. Seed data must contain 10,000 reproducible employees. Currency amounts remain in their recorded currency; totals across currencies are never combined without an explicit exchange-rate source. The interface must make currency and effective date visible, validate salary inputs, and handle empty or failed requests clearly.
+The first release is an internal HR workspace with one assumed user role: HR manager. It includes an employee directory with search and filters; employee creation; employee profile and current salary; salary updates with effective dates and a readable history; and a dashboard with headcount and salary summaries by country, department, and currency. Seed data must contain 10,000 reproducible employees. Currency amounts remain in their recorded currency; totals across currencies are never combined without an explicit exchange-rate source. The interface must make currency and effective date visible, validate salary inputs, and handle empty or failed requests clearly.
 
 ## Deliberate exclusions
 
@@ -18,7 +18,7 @@ The first release is an internal HR workspace with one assumed user role: HR man
 
 ## Quality bar and acceptance
 
-The solution includes a backend, React UI, relational persistence, deterministic seed script for exactly 10,000 employees, and automated tests for salary validation, history, filtering, and summary calculations. A fresh local setup must be documented. The dashboard and directory must remain usable with the full seed dataset. Include requirements, architecture/trade-off notes, and a short demo script; maintain incremental Git commits. Deployment and a recorded video are final delivery steps once a hosting target and recording environment are available.
+The solution includes a backend, React UI, relational persistence, deterministic seed script for exactly 10,000 employees, and automated tests for salary validation, history, filtering, employee creation, and summary calculations. A fresh local setup must be documented. The dashboard and directory must remain usable with the full seed dataset. Include requirements, architecture/trade-off notes, and a short demo script; maintain incremental Git commits. Deployment and a recorded video are final delivery steps once a hosting target and recording environment are available.
 
 ## Assumptions to revisit
 

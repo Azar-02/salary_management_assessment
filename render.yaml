@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: acme-salary-management
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    disk:
+      name: salary-data
+      mountPath: /var/data
+      sizeGB: 1
